@@ -208,7 +208,7 @@ footer {
 }
 
 .article-top {
-    background: url("article-top.jpg") no-repeat;
+    background: url("../images/article-top.jpg") no-repeat;
     background-size: cover;
     padding: 0 0 10px;
     margin-bottom: 20px
